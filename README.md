@@ -59,6 +59,10 @@ With [Inno Setup 6](https://jrsoftware.org/isinfo.php) installed, this makes `bu
 cmake --build --preset release --target installer
 ```
 
+## Licence
+
+Dupes itself is in the public domain under the [Unlicense](LICENSE). The components below are not covered by it.
+
 ## Third-party components
 
 BLAKE3 is included under its own licences, see `third_party/blake3`. The installed app comes with unmodified MSYS2 builds of Qt and other libraries. Their licences are in its `licenses` folder.
